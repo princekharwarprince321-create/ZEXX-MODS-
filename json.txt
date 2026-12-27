@@ -1,0 +1,4 @@
+{
+  "LockApp": true,
+  "Link": "https://t.me/+uFv1XQ8dY_gyOWE1"
+}
